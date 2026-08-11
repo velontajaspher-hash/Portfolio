@@ -72,7 +72,7 @@ export const profile = {
   availability: "Available for Full-Stack, IoT, and Automation Engineering roles",
   typedRoles: ["Computer Engineer", "Full-Stack Developer", "Automation Specialist"],
   avatar: "/jaspher.jpg", 
-  resumeUrl: "#"
+  resumeUrl: "/resume.pdf"
 };
 
 export const navItems: NavItem[] = [

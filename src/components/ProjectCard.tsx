@@ -115,10 +115,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="mt-auto pt-4 border-t border-slate-800/40 flex items-center justify-between">
           <Link 
             href={`/projects/${project.id}`} 
-            className="inline-flex items-center gap-1 text-sm font-semibold text-slate-300 hover:text-cyan-400 transition-colors group/link"
+            className="inline-flex items-center gap-2 text-base font-bold text-cyan-400 hover:text-cyan-300 transition-all duration-200 group/link"
           >
-            <span>Read Case Study</span>
-            <ArrowUpRight size={15} className="text-slate-500 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 group-hover/link:text-cyan-400" />
+            <span className="underline-offset-4 decoration-cyan-400/40 group-hover/link:underline">Read Case Study</span>
+            <ArrowUpRight size={18} className="transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
           </Link>
         </div>
       </div>

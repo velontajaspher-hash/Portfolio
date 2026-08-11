@@ -67,7 +67,7 @@ export function Hero() {
             <a href="#contact" className="inline-flex items-center gap-2 px-5 py-3 border border-slate-800 text-slate-300 font-medium rounded-lg hover:bg-slate-900 transition-colors bg-slate-950/40 backdrop-blur-sm">
               <Mail size={18} /> Contact me
             </a>
-            <a href={profile.resumeUrl} className="p-3 border border-slate-800 text-slate-400 hover:text-slate-200 rounded-lg hover:bg-slate-900 transition-colors bg-slate-950/40 backdrop-blur-sm" aria-label="Download resume">
+            <a href={profile.resumeUrl} download className="p-3 border border-slate-800 text-slate-400 hover:text-slate-200 rounded-lg hover:bg-slate-900 transition-colors bg-slate-950/40 backdrop-blur-sm" aria-label="Download resume">
               <Download size={19} />
             </a>
           </div>

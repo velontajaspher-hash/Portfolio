@@ -17,7 +17,7 @@ export const profile = {
   email: "velontajaspher@gmail.com",
   github: "https://github.com/velontajaspher-hash",
   linkedin: "#",
-  resumeUrl: "#"
+  resumeUrl: "/resume.pdf",
 };
 
 export const skills = {
